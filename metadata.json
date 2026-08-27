@@ -1,0 +1,6 @@
+{
+  "name": "미니유공방 창업가 진로체험",
+  "description": "AI와 함께 만드는 나의 퍼스널 브랜드 & 창업가 진로체험 플랫폼",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
